@@ -5,7 +5,7 @@
         <h2 class="v-report-main-title">微信群年度报告分析器</h2>
         <p class="v-report-desc-text">
           上传
-          <a href="https://github.com/shuakami/qq-chat-exporter" target="_blank" class="v-report-link">chatlog</a>
+          <a href="https://github.com/REI-330/wechat-exporter" target="_blank" class="v-report-link">chatlog</a>
           导出的 JSON，生成您的专属年度回忆。
         </p>
       </div>

@@ -5,6 +5,14 @@
 
 ---
 
+## 🌐 在线体验（免本地配置）
+
+[![Try QQ/微信群聊年度报告生成器 on Socialistic](https://socialistic.ai/api/embed/wx-qq-group-reporter-a82b23?lang=zh)](https://socialistic.ai/zh/skill/wx-qq-group-reporter-a82b23?utm_source=github&utm_medium=readme&utm_campaign=20261223-year-end-seasonal-needs-tools&utm_content=badge)
+
+不想本地配置 Python / Node 环境的话，可以直接在浏览器[上传 QQ/微信聊天记录 JSON 生成年度报告](https://socialistic.ai/zh/skill/wx-qq-group-reporter-a82b23?utm_source=github&utm_medium=readme&utm_campaign=20261223-year-end-seasonal-needs-tools&utm_content=hyperlink)（仍需先按下方步骤用 `QQChatExporter` 或 `Chatlog` 导出 JSON）。
+
+---
+
 ## ✨ 项目核心特性
 
 ### 1. 双平台深度兼容
@@ -70,6 +78,11 @@
 
 **后续运行：**
 直接双击 `start.bat` 即可启动所有服务。
+
+#### Linux / macOS 与 Docker 启动
+
+* **Docker 部署**：仓库内已提供 `Dockerfile` 与 `docker-compose.yml`，详细步骤见 [Docker 部署指南](group%20reporter/DOCKER.md)。
+* **手动启动**：进入 `group reporter/` 目录，复制 `backend/.env.example` 为 `backend/.env`（配置 `FLASK_SECRET_KEY`），安装 `backend/requirements.txt`（若无 C 编译环境导致 `jieba_fast` 安装失败，可改装 `jieba`，分析器已内置自动回退），在 `frontend/` 执行 `npm install && npm run build` 后运行 `python3 backend/app.py`。
 
 ---
 
